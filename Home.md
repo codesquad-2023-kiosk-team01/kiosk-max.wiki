@@ -39,7 +39,7 @@
 - 기타
     - 코어 타임 (10:00 ~ 18:00) 이후에 추가적으로 개발할 경우 줌에 접속해 개발을 진행한다.
 
-## 브랜치 전략
+## 브랜치 전략 🌴
 <img src="https://github.com/codesquad-2023-kiosk-team01/kiosk-max/assets/66981851/3513f48e-8e7b-41cf-86ef-e4b5f9014e15" width=300 heigth=400/>
 
 - `main` : 버전 브랜치
@@ -47,3 +47,43 @@
 - `develop` : 개발 브랜치
   - 브랜치 이름 : feature/[#이슈번호]-[기능]
 
+## 커밋 컨벤션 🗣
+- 커밋 메시지 컨벤션
+    
+    ```
+    type #issue-number : subject
+    
+    body
+    ```
+    
+    ```
+    feat #21 : 로그인
+    
+    세션을 통한 로그인 기능을 개발
+    ```
+    
+    - `feat` : 새로운 기능
+    - `design`: CSS 와 같은 사용자 UI 변경
+    - `fix` : 버그 수정
+    - `docs` : 문서 수정 (README, .gitignore 등)
+    - `test` : 테스트 코드 추가
+    - `refactor` : 리팩토링
+    - `style` : 코드 의미에 영향을 주지 않는 변경사항
+    - `chore` : 빌드 부분 수정사항
+
+## 이슈 템플릿 & PR 템플릿 ☘️
+- 이슈 템플릿
+```markdown
+## AS-IS
+
+## TO-BE
+```
+
+- PR 템플릿
+```markdown
+## What is this PR? 👓
+
+## Key changes 🔑
+
+## To reviewers 👋
+```
