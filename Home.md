@@ -10,9 +10,11 @@
 ![Github](https://img.shields.io/badge/-Github-black?style=flat&logo=Github&logoColor=white)
 
 ### BackEnd
+![Java](https://img.shields.io/badge/-Java-FF7800?style=flat&logo=Java&logoColor=white)
 ![SpringBoot](https://img.shields.io/badge/-SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FA7343?style=flat&logo=AmazonAWS&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white)
+![GitKraken](https://img.shields.io/badge/GitKraken-179287?style=flat&logo=GitKraken&logoColor=white)
 
 ### FrontEnd
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=white)
