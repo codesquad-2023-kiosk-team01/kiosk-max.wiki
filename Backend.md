@@ -14,4 +14,4 @@ Naver 캠퍼스 핵데이 Java 코딩 컨벤션을 적용했습니다.
 - AWS
 
 ## ERD
-![image](https://github.com/codesquad-2023-kiosk-team01/kiosk-max/assets/66981851/c5dc0f9a-20a3-41bc-a691-9fcc296fc8bc)
+![image](https://github.com/codesquad-2023-kiosk-team01/kiosk-max/assets/66981851/06a96c36-fa84-41d4-90bb-da6ec90335df)
