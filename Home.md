@@ -30,6 +30,7 @@
 ![Java](https://img.shields.io/badge/-Java-FF7800?style=flat&logo=Java&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-flat&logo=spring&logoColor=white)
 ![SpringBoot](https://img.shields.io/badge/-SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-236DB33F?style=flat&logo=Swagger&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white)
 ![GitKraken](https://img.shields.io/badge/GitKraken-179287?style=flat&logo=GitKraken&logoColor=white)
 
