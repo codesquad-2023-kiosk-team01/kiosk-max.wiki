@@ -1,0 +1,1 @@
+https://codesquad-2023-kiosk-team01.github.io/kiosk-max/
